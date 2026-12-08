@@ -1,11 +1,11 @@
 # nginx-secure-stack-apk package versions
 # Run: ./update-versions.sh [--dry-run]
 
-alpine: "3.24.2"
+alpine: "3.25.0"
 
 packages:
   nginx:
-    version: "1.30.7"
+    version: "1.30.8"
     github: "nginx/nginx"
 
   libmodsecurity:
@@ -17,11 +17,11 @@ packages:
     github: "owasp-modsecurity/ModSecurity-nginx"
 
   headers-more:
-    version: "0.41"
+    version: "0.42"
     github: "openresty/headers-more-nginx-module"
 
   owasp-crs:
-    version: "4.30.0"
+    version: "4.31.0"
     github: "coreruleset/coreruleset"
 
   geoip2:
@@ -29,5 +29,5 @@ packages:
     github: "leev/ngx_http_geoip2_module"
 
   geoip-db:
-    version: "2026.11"
-    month: "2026-10"
+    version: "2026.12"
+    month: "2026-11"
